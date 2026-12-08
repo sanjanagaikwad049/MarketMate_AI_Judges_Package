@@ -1,0 +1,10 @@
+{% extends "auth.html" %}{% block title %}Create account | MarketMate AI{% endblock %}{% block heading %}Create your account{% endblock %}{% block subheading %}Set up your business workspace in a minute.{% endblock %}
+{% block fields %}
+<div class="mb-3"><label class="form-label">Owner name *</label><input class="form-control" name="owner_name" required></div>
+<div class="mb-3"><label class="form-label">Email address *</label><input class="form-control" type="email" name="email" required></div>
+<div class="mb-3"><label class="form-label">Password * (8+ characters)</label><input class="form-control" type="password" name="password" minlength="8" required></div>
+<hr><div class="mb-3"><label class="form-label">Business name *</label><input class="form-control" name="business_name" required></div>
+<div class="mb-3"><label class="form-label">Business category</label><select class="form-select" name="category">{% for c in ['Retail','Grocery','Restaurant / Cafe','Clothing & Fashion','Beauty & Salon','Home-based business','Other'] %}<option>{{ c }}</option>{% endfor %}</select></div>
+<div class="mb-3"><label class="form-label">Location</label><input class="form-control" name="location" placeholder="e.g. Bidar, Karnataka"></div>
+<div class="mb-3"><label class="form-label">Business description</label><textarea class="form-control" name="description" rows="2"></textarea></div>
+{% endblock %}{% block button %}Create my workspace{% endblock %}
